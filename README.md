@@ -1,0 +1,2 @@
+# pistelaskuri
+Harjoituskokeiden pistelaskuri
